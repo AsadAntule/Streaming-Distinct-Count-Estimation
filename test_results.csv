@@ -1,0 +1,8 @@
+stream_size,exact_count,hll_estimate,absolute_error,error_percent,hash_set_time_ms,hll_time_ms,hash_set_memory_bytes_approx,hll_memory_bytes_approx,precision_p,registers_m,test_case
+0,0,0,0,0.0,0.0076,0.0004,216,36920,10,1024,Empty stream
+10000,1,1,0,0.0,0.12,13.0886,265,36920,10,1024,One ID repeated
+1000,1000,1023,23,2.3,0.1146,1.134,79874,36920,10,1024,All unique (1K)
+10000,10,10,0,0.0,0.2157,9.8959,1198,36920,10,1024,Low cardinality
+10000,10000,9129,871,8.71,0.4336,10.3958,1023394,36920,10,1024,High cardinality
+10000,100,99,1,1.0,0.2426,10.0655,13398,36920,10,1024,Repeated IDs
+10000,2027,2082,55,2.7134,0.1719,10.2425,232425,36920,10,1024,Skewed stream
